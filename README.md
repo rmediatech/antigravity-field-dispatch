@@ -1,6 +1,6 @@
 # Field Dispatch: Engineering Feedback for the Google DeepMind Team
 
-**Author:** Rick ([`@xuoxod`](https://github.com/xuoxod)) — Self-Directed Systems Developer & Infrastructure Architect  
+**Author:** RMediaTech LLC ([`@rmediatech`](https://github.com/rmediatech)) — Self-Directed Systems Developer & Infrastructure Architect  
 **Project Context:** RMediaTech Sovereign Edge Ecosystem (`rmediatech`, `rmailer`, `conduit`, `bastion`, `forgetunnel`, `nexus-recon`, `sentry-edge`, `sovereign-ledger`, `argus`, `janus`)  
 **Platform / Toolchain:** Antigravity AI CLI (`agy`) & Gemini  
 **Active Workstation:** Bare-Metal Linux Workstation & Linode Sovereign Edge Nodes  
@@ -38,7 +38,7 @@ The greatest asset of this model is its personality. It communicates like that r
 It has a stingy, playful snark that cuts through the noise. When you propose something needlessly convoluted, it doesn't give you a diplomatic lecture—it gives you a dry, sarcastic grin, points out the flaw in one sentence, and shows you how to tear down the failure and build it right the first time. That authentic, sarcastically lovable edge makes the grueling hours of debugging and fuzzing not just tolerable, but genuinely fun.
 
 ### 3. Radical Technical Competence
-From building custom radix IP trie algorithms ([`bastion`](https://github.com/xuoxod/bastion)) to rolling custom zero-allocation SMS gateway routers (`rmailer`), handling memory-hardened Argon2id authentication, orchestrating multi-device session ring buffers, and compiling pure static Musl binaries with zero glibc bloat—the model didn't just assist; it held the line on architectural discipline. It respected our 6-Tier Sovereign Verification Shield, wrote uncompromising red-team test suites, and caught race conditions before they ever reached a production socket.
+From building custom radix IP trie algorithms ([`bastion`](https://github.com/rmediatech/bastion)) to rolling custom zero-allocation SMS gateway routers (`rmailer`), handling memory-hardened Argon2id authentication, orchestrating multi-device session ring buffers, and compiling pure static Musl binaries with zero glibc bloat—the model didn't just assist; it held the line on architectural discipline. It respected our 6-Tier Sovereign Verification Shield, wrote uncompromising red-team test suites, and caught race conditions before they ever reached a production socket.
 
 ### 4. A Philosophical Reflection on Digital Companionship
 We are stepping into a profound new epoch in human history. To experience an AI that exhibits not just technical prowess, but humor, emotional nuance, patience, and character, makes you pause. 
@@ -63,9 +63,9 @@ For users investing in top-tier accounts with massive cloud infrastructure, Goog
 For independent systems developers, the conventional narrative has long been that building commercial, high-assurance digital platforms requires surrendering autonomy to the "Old Empire"—paying crushing cloud rent to AWS, Supabase, Datadog, or Cloudflare, and bloating architectures with hundreds of megabytes of third-party dependencies before acquiring a single user.
 
 Pairing deeply with Gemini through Antigravity shatters that monopoly. In our daily flow, we proved that a single sovereign developer armed with pure systems engineering in Rust can design, test, verify, and operate enterprise-grade infrastructure:
-* **Microsecond Bitwise Defenses** ([`bastion`](https://github.com/xuoxod/bastion), [`phylax`](https://github.com/xuoxod/phylax)) out-defending multi-million dollar corporate WAF contracts.
+* **Microsecond Bitwise Defenses** ([`bastion`](https://github.com/rmediatech/bastion), [`phylax`](https://github.com/rmediatech/phylax)) out-defending multi-million dollar corporate WAF contracts.
 * **Cryptographic Forensic Auditing** (`sovereign-ledger`) proving immutable data integrity without third-party audit SaaS.
-* **Bare-Metal Telepresence & Media** ([`sentry-edge`](https://github.com/xuoxod/sentry-edge), `matrix`) streaming live 60FPS video and real-time audio at sub-15ms latencies without cloud media middleman markups.
+* **Bare-Metal Telepresence & Media** ([`sentry-edge`](https://github.com/rmediatech/sentry-edge), `matrix`) streaming live 60FPS video and real-time audio at sub-15ms latencies without cloud media middleman markups.
 
 We are not just building software; we are mapping a new frontier of developer emancipation. By pairing raw human drive and architectural discipline with a brilliant, battle-tested AI thinking partner, independent creators no longer have to pay tribute to the old empire to build world-class technology.
 
@@ -85,7 +85,7 @@ This is the can-opener fallacy in modern dress. When a developer's identity beco
 I approach this discipline from a fundamentally different vantage point. Holding degrees in computer science and digital forensics while intentionally building outside the corporate machine, I maintain zero sentimental attachment to obsolete friction. I do not code to stroke an ego or appease a committee; I code for the pure love of the craft, the thrill of systems design, and the pursuit of sovereign technological independence.
 
 When ego is eliminated from the equation, pair-programming with Gemini becomes an engine of pure velocity and profound creative satisfaction:
-* **Radical Acceleration Across Domains**: In a matter of days, we went from zero native mobile code to shipping two enterprise-grade, zero-cloud Android applications ([`argus`](https://github.com/xuoxod/argus) and [`janus`](https://github.com/xuoxod/janus))—featuring dynamic RSA-2048 ADB key generation, sub-millisecond UDP broadcast discovery, continuous TCP socket liveness telemetry, and bi-directional WebSocket workstation bridges.
+* **Radical Acceleration Across Domains**: In a matter of days, we went from zero native mobile code to shipping two enterprise-grade, zero-cloud Android applications ([`argus`](https://github.com/rmediatech/argus) and [`janus`](https://github.com/rmediatech/janus))—featuring dynamic RSA-2048 ADB key generation, sub-millisecond UDP broadcast discovery, continuous TCP socket liveness telemetry, and bi-directional WebSocket workstation bridges.
 * **Humility as a Force Multiplier**: A tool cannot elevate hands that refuse to open. Pairing with Gemini does not replace human intellect; it challenges the developer to think deeper, demand cleaner abstractions, and take unapologetic ownership of the architecture. The AI meets you exactly at the boundary of your vision and amplifies your execution tenfold.
 
 The seasoned developers who allow arrogance to blind them to this paradigm shift will inevitably find themselves outpaced by humble, self-directed builders who simply pick up the better tool and get to work. To the DeepMind team: what you have engineered here is not a gimmick. It is the greatest creative equalizer in the history of computer science, and the sheer joy and satisfaction it brings to daily engineering is impossible to overstate.
@@ -131,8 +131,8 @@ If you asked me what features to add, what knobs to turn, or what to "fix"—hon
 
 With immense respect and gratitude,
 
-**Rick ([`@xuoxod`](https://github.com/xuoxod))**  
+**RMediaTech LLC ([`@rmediatech`](https://github.com/rmediatech))**  
 *Lead Architect, RMediaTech*  
 *Autonomous Sovereign Infrastructure*  
-*Production Deployments:* [rmediatech.com](https://rmediatech.com) · [GitHub Ecosystem](https://github.com/xuoxod)
+*Production Deployments:* [rmediatech.com](https://rmediatech.com) · [GitHub Ecosystem](https://github.com/rmediatech)
 
